@@ -1,0 +1,79 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    text-align: center;
+  }
+  
+  body {
+    margin: 0;
+    background-color: lightgray;
+  }
+  
+  header {
+    background-color: black;
+    height: 50px;
+  }
+  
+  main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 400px; 
+    padding: 40px 0;
+  }
+  
+  fieldset {
+    padding: 30px;
+    background-color: white;
+    border-radius: 10px;
+  }
+  
+  legend {
+    color: blue;
+    font-size: 25px;
+  }
+  
+  form {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  input {
+    width: 300px;
+    height: 35px;
+    margin: 0 auto;
+    padding: 5px 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  
+  button {
+    width: 150px;
+    margin: 0 auto;
+    padding: 10px 20px;
+    background-color: lightblue;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+  }
+  
+  
+  footer {
+    background-color: blue;
+    height: 50px;
+  }
+
+  form ul{
+    list-style: none;
+  }
+  form ul li span{
+    display: block;
+  }
+  form ul li input{
+    display: block;
+  }
+
+
+
+  
